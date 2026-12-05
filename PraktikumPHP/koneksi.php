@@ -1,0 +1,12 @@
+<?php
+// Koneksi ke database (sesuaikan jika password root Anda tidak kosong)
+$host = "localhost";
+$user = "root";
+$pass = "";
+$db   = "db_praktikum";
+
+$koneksi = mysqli_connect($host, $user, $pass, $db);
+if (!$koneksi) {
+    die("Koneksi gagal: " . mysqli_connect_error());
+}
+?>
