@@ -1,5 +1,4 @@
 <?php
-// Koneksi ke database (sesuaikan jika password root Anda tidak kosong)
 $host = "localhost";
 $user = "root";
 $pass = "";
@@ -10,3 +9,7 @@ if (!$koneksi) {
     die("Koneksi gagal: " . mysqli_connect_error());
 }
 ?>
+<!-- Nama  : Mu'iz Habib Ashabih
+     NIM   : 252520109
+     Kelas : B 
+-->
